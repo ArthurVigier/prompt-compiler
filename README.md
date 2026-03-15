@@ -144,7 +144,7 @@ If this negative result is useful to your work:
   title={PromptCompiler: Knowledge-Aware Embedding Enrichment — A Negative Result},
   author={Arthur},
   year={2025},
-  url={https://github.com/[your-handle]/prompt-compiler}
+  url={https://github.com/ArthurVigier/prompt-compiler}
 }
 ```
 
