@@ -1,0 +1,59 @@
+{
+  "n_prompts": 30,
+  "metrics": {
+    "participation_ratio": {
+      "baseline_mean": 3.531871999899546,
+      "enriched_mean": 3.501135086417199,
+      "layers_improved": 0
+    },
+    "effective_rank": {
+      "baseline_mean": 6.641946639120579,
+      "enriched_mean": 6.610295162796975,
+      "layers_improved": 0
+    },
+    "cka": {
+      "baseline_consecutive_mean": 0.9732514560222626,
+      "enriched_consecutive_mean": 0.9729881092905999,
+      "cross_early": 0.9998883605003357,
+      "cross_mid": 0.9999998486959017,
+      "cross_late": 0.9999870737393697,
+      "converges_in_late_layers": true
+    },
+    "isotropy": {
+      "baseline_mean": 0.5850826561450958,
+      "enriched_mean": 0.5901464521884918,
+      "improved": true
+    },
+    "norm_trajectory": {
+      "baseline_final": 244.74864196777344,
+      "enriched_final": 244.72886657714844,
+      "ratio_final": 0.9999192012238924
+    }
+  },
+  "verdict": {
+    "n_positive": 2,
+    "n_negative": 0,
+    "signals": [
+      [
+        "participation_ratio",
+        "NEUTRAL",
+        "Similar dimensionality (3.5 vs 3.5)"
+      ],
+      [
+        "cka_convergence",
+        "POSITIVE",
+        "Representations converge in late layers (enrichment is additive)"
+      ],
+      [
+        "isotropy",
+        "POSITIVE",
+        "Representations are more isotropic (better space utilization)"
+      ],
+      [
+        "layer_predictability",
+        "NEUTRAL",
+        "Similar inter-layer consistency"
+      ]
+    ]
+  }
+}
